@@ -2,5 +2,4 @@
 
 🎉 Accepted to CVPR 2026
 
-Official implementation will be released soon.
-
+The official implementation will be released soon at: https://github.com/AIRC-KETI/OpenFS.
